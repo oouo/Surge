@@ -1,47 +1,23 @@
 # NAME: 深巷有喵的「Meta」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Surge
-# UPDATED: 2026.12.25 07:48:41
-# TOTAL: 40
+# UPDATED: 2026.12.26 07:35:30
+# TOTAL: 16
 
 # ======= 上游同步规则 ========
-DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,fb.com
-DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,aboutfacebook.com
-DOMAIN-SUFFIX,facebook.net
-DOMAIN-SUFFIX,facebookmail.com
-DOMAIN-SUFFIX,fb.gg
-DOMAIN-SUFFIX,fb.me
-DOMAIN-SUFFIX,fb.watch
-DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
-DOMAIN-SUFFIX,fbsbx.com
-DOMAIN-SUFFIX,instagram.com
-DOMAIN-SUFFIX,cdninstagram.com
-DOMAIN-SUFFIX,ig.me
-DOMAIN-SUFFIX,instagr.am
-DOMAIN-SUFFIX,oninstagram.com
-DOMAIN-SUFFIX,messenger.com
-DOMAIN-SUFFIX,m.me
-DOMAIN-SUFFIX,whatsapp.com
-DOMAIN-SUFFIX,whatsapp.net
-DOMAIN-SUFFIX,wa.me
-DOMAIN-SUFFIX,meta.vc
-DOMAIN-SUFFIX,whatsapp.biz
-DOMAIN-SUFFIX,whatsappbusiness.com
-DOMAIN-SUFFIX,threads.net
-DOMAIN-SUFFIX,threads.com
-DOMAIN-SUFFIX,oculus.com
-DOMAIN-SUFFIX,oculuscdn.com
-DOMAIN-SUFFIX,getsupernatural.com
-DOMAIN-SUFFIX,ocul.us
-DOMAIN-SUFFIX,oculusvr.com
-DOMAIN-SUFFIX,atdmt.com
-DOMAIN-SUFFIX,atdmt2.com
-DOMAIN-SUFFIX,atlasdmt.com
-DOMAIN-SUFFIX,expresswifi.com
-DOMAIN-SUFFIX,freebasics.com
-DOMAIN-SUFFIX,freebasics.net
-DOMAIN-SUFFIX,internet.org
-DOMAIN-SUFFIX,mapillary.com
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200141-BUR 1798241733 3463696277</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
